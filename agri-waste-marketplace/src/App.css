@@ -1,0 +1,325 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f8f2;
+  color: #26352a;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  background: #238442;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 7px;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #145b2c;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* NAVIGATION */
+
+.navbar {
+  background: #174d2b;
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.navbar h2 {
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nav-links button {
+  background: transparent;
+  color: white;
+}
+
+.nav-links button:hover {
+  background: #28653c;
+}
+
+.nav-links .sell-button {
+  background: #f3b82f;
+  color: #26352a;
+}
+
+/* HERO SECTION */
+
+.hero {
+  background: linear-gradient(135deg, #e4f2df, #f5f9ed);
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.tag {
+  color: #238442;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  color: #174d2b;
+  font-size: 45px;
+  margin: 20px 0;
+  line-height: 1.2;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 25px;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.main-button {
+  margin: 5px;
+  padding: 15px 25px;
+}
+
+.secondary-button {
+  background: #e5a92b;
+  color: #222;
+  margin: 5px;
+}
+
+.secondary-button:hover {
+  background: #d19517;
+}
+
+.refresh-button {
+  margin: 5px;
+}
+
+/* FEATURES AND CARDS */
+
+.features,
+.marketplace {
+  padding: 55px 7%;
+  text-align: center;
+}
+
+.features h2,
+.marketplace h1 {
+  color: #174d2b;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  color: #68776c;
+  margin-bottom: 25px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin: 30px 0;
+}
+
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  flex: 1 1 220px;
+  max-width: 340px;
+  text-align: left;
+}
+
+.card h3 {
+  color: #174d2b;
+  margin-bottom: 15px;
+  font-size: 21px;
+}
+
+.card p {
+  margin: 12px 0;
+  color: #59665d;
+  line-height: 1.5;
+}
+
+.emoji {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.listing-card button {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.impact-card {
+  text-align: center;
+}
+
+.impact-card h2 {
+  color: #238442;
+  margin: 12px 0;
+}
+
+/* SEARCH */
+
+.search-box {
+  width: 90%;
+  max-width: 550px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline-color: #238442;
+}
+
+.empty {
+  margin: 30px;
+  color: #777;
+}
+
+.note {
+  color: #777;
+  margin-top: 20px;
+}
+
+/* DATABASE ERROR */
+
+.error-message {
+  background: #ffe5e5;
+  color: #9b1c1c;
+  padding: 15px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.error-message button {
+  margin-left: 12px;
+  background: #9b1c1c;
+}
+
+/* FARMER FORM */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+.form-section {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 30px;
+  background: white;
+  border-radius: 14px;
+}
+
+.form-section h2 {
+  color: #174d2b;
+  margin-bottom: 10px;
+}
+
+.form-section p {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.form-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.form-section input,
+.form-section select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 14px;
+}
+
+.close-button {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 8px 12px;
+  background: #eee;
+  color: #333;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  background: #174d2b;
+  color: white;
+  padding: 35px 15px;
+  margin-top: 40px;
+}
+
+footer p {
+  margin-top: 12px;
+  color: #d9e8dc;
+  font-size: 14px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  .nav-links {
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .hero {
+    padding: 70px 15px;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 100%;
+  }
+}
